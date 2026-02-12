@@ -1,11 +1,10 @@
 ---
 name: scientific-honesty-framework
-description: Detect self-deception and cargo cult thinking using Feynman's principles
-  of intellectual integrity.
+description: Detect self-deception and cargo cult thinking using Feynman's principles of intellectual integrity.
 license: MIT
 metadata:
-  version: 1.0.0
   author: sethmblack
+  version: 1.0.1
 keywords:
 - scientific-honesty-framework
 - writing
